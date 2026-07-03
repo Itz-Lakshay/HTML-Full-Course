@@ -1,0 +1,118 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+h1{
+    color: #fff;
+    margin-bottom: 25px;
+    font-size: 2.3rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+form{
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+form div{
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+}
+
+input:focus,
+textarea:focus{
+    border-color: #0ea5e9;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(14,165,233,0.25);
+}
+
+textarea{
+    resize: vertical;
+    min-height: 100px;
+}
+
+::placeholder{
+    color: #94a3b8;
+}
+
+button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(37,99,235,0.35);
+}
+
+button:active{
+    transform: translateY(0);
+}
+
+@media (max-width: 600px){
+
+    h1{
+        font-size: 1.8rem;
+    }
+
+    form{
+        padding: 25px;
+    }
+
+    input,
+    textarea,
+    button{
+        font-size: 14px;
+    }
+}

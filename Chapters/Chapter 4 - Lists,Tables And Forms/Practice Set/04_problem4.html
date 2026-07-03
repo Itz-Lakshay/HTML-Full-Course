@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Stats</title>
+    <style>
+        /* Google Font */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1d4350, #a43931);
+            padding: 20px;
+        }
+
+        table {
+            width: 700px;
+            max-width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        thead {
+            background: #1e3a8a;
+            color: #fff;
+        }
+
+        th,
+        td {
+            padding: 16px 20px;
+            text-align: center;
+        }
+
+        thead th {
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr {
+            transition: background 0.3s ease;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        tbody tr:hover {
+            background: #dbeafe;
+            cursor: pointer;
+        }
+
+        tbody td,
+        tbody th {
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 16px;
+        }
+
+        tbody tr:last-child td,
+        tbody tr:last-child th {
+            border-bottom: none;
+        }
+
+        @media (max-width: 600px) {
+
+            th,
+            td {
+                padding: 12px;
+                font-size: 14px;
+            }
+
+            thead th {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Score</th>
+                <th>Season</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Virat Kohli</td>
+                <th>900</th>
+                <th>2016</th>
+            </tr>
+
+            <tr>
+                <td>Rohit Sharma</td>
+                <td>450</td>
+                <th>2019</th>
+            </tr>
+
+            <tr>
+                <td>Manish Pandey</td>
+                <td>750</td>
+                <td>2016</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>
